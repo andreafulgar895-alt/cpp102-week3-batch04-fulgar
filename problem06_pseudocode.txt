@@ -1,0 +1,7 @@
+START
+INPUT sum of fixed daily budget
+INPUT number of days
+INPUT sum of transportation allowance
+PROCESS monthly budget = number of days (sum of fixed daily budget + sum of transportation allowance)
+DISPLAY the total monthly budget
+END

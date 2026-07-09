@@ -1,0 +1,5 @@
+Start
+step 1: Get the radius of the circular table top
+step 2: Solve for the area of a circle and use the formula A=2(3.1416)r^2
+step 4: Display the area of a circle
+End

@@ -1,0 +1,6 @@
+Start
+step 1: ask for the prices of the three items
+step 2: ask for the quantity of the three items
+step 3: Get the sum of the total cost for the three items
+step 4: Display the total cost for all three items combined.
+End

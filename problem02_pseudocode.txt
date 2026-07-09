@@ -1,0 +1,5 @@
+START
+INPUT num of radius
+PROCESS area = 2(3.1416)r^2
+DISPLAY area of a circle
+END

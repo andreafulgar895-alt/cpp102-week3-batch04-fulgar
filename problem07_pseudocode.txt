@@ -1,0 +1,7 @@
+START
+INPUT num of lab work
+INPUT num of attendance
+INPUT num of quiz scores
+PROCESS laboratory standing = num of lab work (0.4) + mum of attendance (0.2) + num of quiz scores (0.4)
+DISPLAY The total of laboratory standing
+END

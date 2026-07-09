@@ -1,0 +1,6 @@
+Start
+step 1: get the students general weighted average
+step 2: if the general weighted verage is 90 and above, they are "Eligible for Scholarship"
+step 3: if the general weighted verage is below 90, they are "Not Eligible for Scholarship"
+step 4: Display "Eligible for Scholarship" or "Not Eligible for Scholarship" if the conditions are met.
+End

@@ -1,0 +1,8 @@
+Start
+step 1: Get the fixed daily budget
+step 2: Get the number of days
+step 3: Get the budget for transportation allowance
+step 4: Add the fixed daily budget with the budget for transportation allowance
+step 5: Multiply to the number of days to the total sum of budget per days
+step 6: Display the total monthly budget
+End

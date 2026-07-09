@@ -1,0 +1,7 @@
+Start
+step 1: get the sum of the three project scores
+step 2: ask for the passing percent
+step 3: get the total sum of the three project scores
+step 4: Multiply the total sum of the three project scores to the percentage needed to pass.
+step 5: Display the average
+End

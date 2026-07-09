@@ -1,0 +1,6 @@
+Start
+step 1: get the fixed rate per kilowatt-hour consumed
+step 2: get the total kWh consumed
+step 3: Multiply the toal kWh consumed to the fixed rate per kilowatt-hour consumed
+step 4: Display the electrical bill
+End

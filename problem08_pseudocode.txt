@@ -1,0 +1,8 @@
+START
+INPUT num lof general weighted average
+IF  90-100
+    "Eligible for Scholarship"
+ELSE below 90
+    "Not Eligible for Scholarship"
+DISPLAY "Eligible for Scholarship" or "Not Eligible for Scholarship"
+END

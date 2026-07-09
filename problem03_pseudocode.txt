@@ -1,0 +1,6 @@
+START
+INPUT num of fixed rate per kWh 
+INPUT num of total kWh 
+PROCESS num of fixed rate per kWh x num of total kWh
+DISPLAY product of elctrical bill
+END

@@ -1,0 +1,6 @@
+START
+INPUT num 1-num 3 project scores
+INPUT percentage for passing 
+PROCESS sum of num 1-num 3 x percentage
+DISPLAY Average score
+END

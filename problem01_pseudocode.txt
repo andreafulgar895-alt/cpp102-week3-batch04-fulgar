@@ -1,0 +1,6 @@
+START
+INPUT num of friends
+INPUT num of snacks
+PROCESS num of snacks/num of friends
+DISPLAY total amount per person
+END

@@ -1,0 +1,6 @@
+Start
+step 1: Count the total number of friends.
+step 2: Get the total number of snacks.
+step 3: Divide the amount of snacks to the number of friends.
+step 4: Display the total amount.
+End

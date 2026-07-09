@@ -1,0 +1,7 @@
+Start
+step 1: get the sum of lab work, attendance, and quiz scores.
+step 2: get the weighted percentage.
+step 3: Compute the laboratory standing.
+step 4: num of lab work (0.4) + mum of attendance (0.2) + num of quiz scores (0.4)
+step 5: Display the laboratory standing result.
+End

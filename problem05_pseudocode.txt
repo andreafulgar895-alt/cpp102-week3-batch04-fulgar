@@ -1,0 +1,6 @@
+START
+INPUT sum of quantity per item
+INPUT sum of prices per item
+PROCESS total sum of item1 + total sum of item2 + total sum of item3
+DISPLAY the total cost of all the items
+END
